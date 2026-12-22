@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ken RJ D. Ledesma | Mechanical Engineering, CAD &amp; CFD</title>
+  <meta name="description" content="CAD, CFD and piping projects by mechanical engineering student Ken RJ D. Ledesma.">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Ken RJ Ledesma</a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills &amp; Certs</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="assets/LEDESMA_KENRJ-CV26.pdf" download>Download CV</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Ken RJ D. Ledesma</h1>
+    <p class="headline">Mechanical Engineering Student | CAD &amp; CFD Specialist</p>
+    <p>Iruhin East, Tagaytay City, Cavite, Philippines</p>
+    <p><a href="tel:09491332558">09491332558</a><br><a data-mail href="mailto:kenrj.ledesa@lspu.edu.ph">kenrj.ledesa@lspu.edu.ph</a></p>
+    <div class="row">
+      <a class="btn" href="#projects">View Projects</a>
+      <a class="btn alt" href="assets/LEDESMA_KENRJ-CV26.pdf" download>Download CV</a>
+      <a class="btn alt" href="#contact">Contact Me</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <h3>Laguna State Polytechnic University, Siniloan, Laguna</h3>
+    <p>Bachelor of Arts in Mechanical Engineering. Expected graduation: July 2027.</p>
+    <p>Relevant coursework: Engineering Mechanics, Thermodynamics, Computer Aided Design (CAD), Machine Design, Fluid Mechanics, and Power Plant Design.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="row" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience, leadership and activities</h2>
+    <ol class="timeline">
+      <li><h3>Head Barista, Cuppekopi</h3><p class="meta">Tagaytay City, Cavite. March 2026 to September 2026</p>
+        <ul><li>Authored an end-to-end café operations manual from scratch, standardizing equipment operation, maintenance procedures, SOPs, and quality control workflows.</li>
+        <li>Trained and mentored incoming baristas on equipment calibration, extraction parameters, and documented workflows.</li></ul></li>
+      <li><h3>Barista, Bean There Slowbar</h3><p class="meta">Pagsanjan, Laguna. June 2025 to February 2026</p>
+        <p>Maintained quality assurance across specialty coffee and beverage production through routine grinder and espresso calibration (grind size, dose, yield, and extraction).</p></li>
+      <li><h3>External Committee Member, Pambansang Samahan ng Inhenyero Mekanikal (PSIM)</h3><p class="meta">PSIM National 2023 and Local MESCON 2024</p>
+        <p>Conducted institutional outreach to universities and mechanical engineering student chapters across Luzon and nationwide; coordinated invitations, registration guidelines, and competition details.</p></li>
+      <li><h3>Student Member, Mechanical Engineering Society</h3><p class="meta">LSPU Siniloan Campus. 2021 to present</p>
+        <p>Actively participated in academic, extracurricular, and organizational initiatives.</p></li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2>Skills and certifications</h2>
+    <dl>
+      <dt>Technical skills</dt><dd>Autodesk AutoCAD, Autodesk CFD, Ansys Fluent Student Version, Basic Computer Skills</dd>
+      <dt>Languages</dt><dd>Fluent in Filipino; conversational proficiency in English</dd>
+      <dt>Interests</dt><dd>CAD and CFD works, machine diagnostics and overhauling, learning new engineering concepts</dd>
+    </dl>
+    <h3>Certifications and conferences (PSIM)</h3>
+    <ul>
+      <li>3rd National Mechanical Engineering Students Conference, PICC Pasay City, Metro Manila (Sept 27, 2023)</li>
+      <li>4th National Mechanical Engineering Students Conference, Las Piñas, Metro Manila (Sept 16, 2024)</li>
+      <li>3rd LRC Mechanical Engineering Students Conference, Calamba, Laguna (March 26, 2025)</li>
+      <li>6th National Mechanical Engineering Students Conference (Online), Las Piñas, Metro Manila (Sept 22, 2026)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>kenrj.ledesa@lspu.edu.ph<br>09491332558</p>
+    <div class="row">
+      <button class="btn" data-copy="kenrj.ledesa@lspu.edu.ph" data-label="Email">Copy email</button>
+      <button class="btn" data-copy="09491332558" data-label="Phone number">Copy phone</button>
+      <a class="btn alt" href="mailto:kenrj.ledesa@lspu.edu.ph">Send Email</a>
+    </div>
+  </section>
+</main>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <button class="close" data-close>Close</button>
+  <div id="m-body"></div>
+</dialog>
+<dialog id="lightbox" aria-label="Enlarged image">
+  <button class="close" data-close>Close</button>
+  <img id="lb-img" src="data:," alt="">
+</dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
